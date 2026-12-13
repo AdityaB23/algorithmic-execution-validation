@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or refer to this project, please cite it as below."
+title: "Algorithmic Execution and Model Validation: A Synthetic VWAP-Style Execution Prototype"
+authors:
+  - family-names: Bawane
+    given-names: Aditya
+year: 2026
+version: 1.0.0
+type: software
+license: MIT
