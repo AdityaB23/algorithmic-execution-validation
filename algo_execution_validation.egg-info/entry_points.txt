@@ -1,2 +1,0 @@
-[console_scripts]
-algo-execution-validation = algo_execution_validation.cli:main
