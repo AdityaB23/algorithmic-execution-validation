@@ -84,7 +84,7 @@ $$
 The simulator uses cumulative target quantities. In interval $t$, the desired quantity is the cumulative target less the quantity already executed. Executed quantity is capped by both the remaining parent order and a maximum participation rate multiplied by that interval's realised market volume:
 
 $$
-q_t^{exec}=\min\left(\max\left(0,Q\sum_{j=1}^{t}w_j-\sum_{j<t}q_j^{exec}\right),\ \rho V_t,\ Q-\sum_{j<t}q_j^{exec}\right).
+q_{t}^{\mathrm{exec}} = \min\left[\max\left(0,Q\sum_{j=1}^{t}w_j  -   \sum_{j=1}^{t-1}q_{j}^{\mathrm{exec}}    \right),    \rho V_t,    Q-\sum_{j=1}^{t-1}q_{j}^{\mathrm{exec}}\right].
 $$
 
 Here $w_t$ is either the TWAP or forecast-driven weight and $\rho$ is the maximum participation parameter.
